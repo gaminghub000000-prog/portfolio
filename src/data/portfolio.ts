@@ -24,8 +24,11 @@ export const clips: Clip[] = [
   {
     id: "showreel",
     title: "Showreel",
-    meta: "Intro",
-    file: "/showreel.mp4",
+    meta: "Intro · 1080p60",
+    file: "https://cdn.jsdelivr.net/gh/gaminghub000000-prog/portfolio@main/public/showreel.mp4",
+    thumb:
+      "https://cdn.jsdelivr.net/gh/gaminghub000000-prog/portfolio@main/public/showreel-thumb.jpg",
+    url: "https://drive.google.com/file/d/1zi44RahS04BuaTRS24LfST3VgORkgoxl/view?usp=drivesdk",
   },
   {
     id: "long-form",
