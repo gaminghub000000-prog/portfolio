@@ -15,7 +15,7 @@ export const site = {
   title: "Ayu — Gaming Video Editor",
   description:
     "I’m Ayu, a gaming video editor working in Adobe Premiere Pro. Send a raw VOD or gameplay clip and I’ll cut a fast-paced vertical edit ready for Shorts or Reels.",
-  email: "ayushsangwan04@gmail.com",
+  email: "chulbulaayu@gmail.com",
   discord: "chulbulaayu1",
   instagram: "https://instagram.com/chulbulaayu",
 };
