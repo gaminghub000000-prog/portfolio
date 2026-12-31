@@ -1,58 +1,56 @@
-export type Project = {
+export type Clip = {
+  id: string;
   title: string;
-  description: string;
-  tags: string[];
-  href: string;
-  repo?: string;
+  meta: string;
+  file?: string;
+  embed?: string;
+  url?: string;
+  thumb?: string;
+  tall?: boolean;
 };
 
-export const portfolio = {
-  name: "Your Name",
-  handle: "gaminghub000000-prog",
-  role: "Developer & Designer",
-  location: "Available Worldwide",
-  availability: "Open to opportunities",
-  tagline: "I build fast, thoughtful web apps and digital experiences.",
-  about:
-    "Update this section in src/data/portfolio.ts with your story, focus areas, and what you enjoy building. Every push to the main branch automatically deploys live via Vercel.",
-  email: "chulbulaayu@gmail.com",
-  social: {
-    github: "https://github.com/gaminghub000000-prog",
-    linkedin: "",
-    twitter: "",
-  },
-  skills: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
-    "Node.js",
-    "PostgreSQL",
-    "Git & GitHub",
-    "Vercel",
-  ],
-  projects: [
-    {
-      title: "Project One",
-      description:
-        "A concise summary of what this project does, the problem it solves, and the outcome.",
-      tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-      href: "https://github.com/gaminghub000000-prog/portfolio",
-      repo: "https://github.com/gaminghub000000-prog/portfolio",
-    },
-    {
-      title: "Project Two",
-      description:
-        "Highlight another favorite build—mention the stack, architecture, or metrics that matter.",
-      tags: ["React", "Node.js", "API"],
-      href: "https://github.com/gaminghub000000-prog",
-    },
-    {
-      title: "Project Three",
-      description:
-        "Showcase an experiment, open-source tool, or UI system you designed and shipped.",
-      tags: ["Design System", "UI/UX", "Vercel"],
-      href: "https://github.com/gaminghub000000-prog",
-    },
-  ] satisfies Project[],
+export const site = {
+  brand: "AYU",
+  brandSuffix: "EDITS",
+  title: "Ayu — Gaming Video Editor",
+  description:
+    "I’m Ayu, a gaming video editor working in Adobe Premiere Pro. Send a raw VOD or gameplay clip and I’ll cut a fast-paced vertical edit ready for Shorts or Reels.",
+  email: "ayushsangwan04@gmail.com",
+  discord: "chulbulaayu1",
+  instagram: "https://instagram.com/chulbulaayu",
 };
+
+export const clips: Clip[] = [
+  {
+    id: "showreel",
+    title: "Showreel",
+    meta: "Intro",
+    file: "/showreel.mp4",
+  },
+  {
+    id: "long-form",
+    title: "Long-Form Edit",
+    meta: "YouTube · 16:9",
+    embed: "https://www.youtube.com/embed/27GfpekkamE?autoplay=1&rel=0",
+    url: "https://youtu.be/27GfpekkamE",
+    thumb: "https://i.ytimg.com/vi/27GfpekkamE/hqdefault.jpg",
+  },
+  {
+    id: "short-1",
+    title: "Gaming Short #1",
+    meta: "YouTube Short · 9:16",
+    tall: true,
+    embed: "https://www.youtube.com/embed/WtMv8wWEdsg?autoplay=1&rel=0",
+    url: "https://youtube.com/shorts/WtMv8wWEdsg",
+    thumb: "https://i.ytimg.com/vi/WtMv8wWEdsg/hqdefault.jpg",
+  },
+  {
+    id: "short-2",
+    title: "Gaming Short #2",
+    meta: "Instagram Reel · 9:16",
+    tall: true,
+    embed: "https://www.instagram.com/p/DXdyNN9jEp0/embed",
+    url: "https://www.instagram.com/p/DXdyNN9jEp0/",
+    thumb: "/reel-thumb.jpg",
+  },
+];

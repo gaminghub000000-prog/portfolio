@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { portfolio } from "@/data/portfolio";
+import { site } from "@/data/portfolio";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: `${portfolio.name} — ${portfolio.role}`,
-  description: portfolio.tagline,
+  title: site.title,
+  description: site.description,
 };
 
 export default function RootLayout({
@@ -14,9 +14,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-zinc-950 text-zinc-100 antialiased">
-        {children}
-      </body>
+      <head>
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;700&display=swap"
+        />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }

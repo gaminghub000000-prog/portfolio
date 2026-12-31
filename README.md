@@ -1,12 +1,13 @@
-# Portfolio
+# AYU.EDITS — Gaming Video Editor Portfolio
 
-A modern, minimal portfolio built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**, connected to **GitHub** and **Vercel**.
+Interactive NLE timeline-style portfolio built with **Next.js (App Router)**, **TypeScript**, and deployed on **Vercel**.
 
-## Customize your content
+## Customize clips & contact info
 
-Edit a single file:
-
-- `src/data/portfolio.ts` — update your name, role, bio, email, social links, skills, and projects.
+- `src/data/portfolio.ts` — edit your clips, YouTube/Instagram embeds, email, Discord, and Instagram link.
+- Optional media files (drop into `public/`):
+  - `public/showreel.mp4` — auto-plays as the first clip (automatically hidden until added).
+  - `public/reel-thumb.jpg` — thumbnail for the Instagram Reel clip.
 
 ## Local development
 
@@ -15,8 +16,4 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## Deployment
-
-Pushing changes to the `main` branch on GitHub automatically triggers a Vercel deployment.
+Open [http://localhost:3000](http://localhost:3000).
